@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "kotifier",
+  "productName": "Kotifier",
   "version": "0.1.0",
   "identifier": "com.knile.kotifier",
   "build": {
@@ -12,9 +12,11 @@
   "app": {
     "windows": [
       {
-        "title": "kotifier",
-        "width": 800,
-        "height": 600
+        "title": "Kotifier - Desktop Notification Service",
+        "width": 1000,
+        "height": 700,
+        "minWidth": 800,
+        "minHeight": 600
       }
     ],
     "security": {
